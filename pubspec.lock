@@ -227,7 +227,7 @@ packages:
     description:
       path: "."
       ref: windows-support
-      resolved-ref: "3010ef42627eee0dd16d3d9335461006b45486f7"
+      resolved-ref: b6045afc9c835703f53ec83409263567d2513d9a
       url: "https://github.com/ErezLavi/flutter_midi_pro.git"
     source: git
     version: "3.1.7"
